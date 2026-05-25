@@ -1,0 +1,22 @@
+# Logs
+*.log
+
+# Compiled binaries
+/pokedex
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.*
+
+# macOS
+.DS_Store
+
+# Editor / IDE (optional — remove if you commit shared settings)
+.idea/
+.vscode/
